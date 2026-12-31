@@ -36,7 +36,6 @@ class EULA:
             return 0
 
     def prompt_eula(self):
-        globals.init()
         os.system('cls' if os.name == 'nt' else 'clear')
         notice = '_____________________________________________________________________________\n'
         notice += '|                 ATTENTION!!! ATTENTION!!! ATTENTION!!!                    |\n'
@@ -51,7 +50,7 @@ class EULA:
         notice += '|infect your machines with live and dangerous malwares!                     |\n'
         notice += '|___________________________________________________________________________|\n'
         print(red(notice))
-        eula_answer = raw_input(
+        eula_answer = input(
             'Type YES in captial letters to accept this EULA.\n > ')
         if eula_answer == 'YES':
             new = open(globals.vars.eula_file, 'a')
